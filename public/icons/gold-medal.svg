@@ -27,11 +27,11 @@
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_212_7071" result="shape"/>
 </filter>
 <linearGradient id="paint0_linear_212_7071" x1="19.0152" y1="5.15869" x2="19.0152" y2="36.1613" gradientUnits="userSpaceOnUse">
-<stop stop-color="#FFC600"/>
+<stop offset="0" stop-color="#FFC600"/>
 <stop offset="1" stop-color="#FFDE69"/>
 </linearGradient>
 <linearGradient id="paint1_linear_212_7071" x1="19.082" y1="12.2224" x2="19.082" y2="27.9199" gradientUnits="userSpaceOnUse">
-<stop stop-color="#FFFCDD"/>
+<stop offset="0" stop-color="#FFFCDD"/>
 <stop offset="1" stop-color="#FFE896"/>
 </linearGradient>
 </defs>
